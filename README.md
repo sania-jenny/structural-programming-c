@@ -23,7 +23,7 @@ It is intended to serve as:
 
 | Field       | Detail                              |
 |-------------|-------------------------------------|
-| **Author**  | Sania Akter Jenny                   |
+| **Author**  | MST SANIA AKTER JENNY               |
 | **Course**  | Structural Programming Language (SPL)|
 | **Language**| C (C11)                             |
 | **Toolchain**| GCC / MinGW, VS Code               |
